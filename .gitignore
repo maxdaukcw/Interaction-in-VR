@@ -51,6 +51,7 @@ Plugins/*/Binaries/*
 
 # Builds
 Build/*
+Android_ASTC
 
 # Whitelist PakBlacklist-<BuildConfiguration>.txt files
 !Build/*/
